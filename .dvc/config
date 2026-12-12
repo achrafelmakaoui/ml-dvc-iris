@@ -2,5 +2,5 @@
     remote = b2remote
 ['remote "b2remote"']
     url = s3://mlops-dvc-achraf-2026/dvc-storage/iris
-    endpointurl = s3.eu-central-003.backblazeb2.com
+    endpointurl = https://s3.eu-central-003.backblazeb2.com
     region = eu-central-003
